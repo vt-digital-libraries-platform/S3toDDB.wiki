@@ -1,11 +1,11 @@
 # Special cases for CSV values
 
-* _**Visibility**_ field: 
-- For collection metadata file, if _**Visibility**_ field is not provided, it is set to FALSE.
-- For item metadata file, if _**Visibility**_ field is not provided, it is set to TRUE.
+## _**Visibility**_ field: 
+* For collection metadata file, if _**Visibility**_ field is not provided, it is set to FALSE.
+* For item metadata file, if _**Visibility**_ field is not provided, it is set to TRUE.
 
 ## IAWA repository
-### Rights and Bibliographic Citation fields 
+### _**Rights**_ and _**Bibliographic Citation**_ fields 
 * If they are not provided in the metadata file, the rights_statement and bibliographic_citation will be auto-generated based on the title field
 
 ### **_Circa_** field
